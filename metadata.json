@@ -1,0 +1,8 @@
+{
+  "name": "Andamios en Juego: Taller de la ZDP",
+  "description": "Dispositivo interactivo mobile-first para futuros docentes de Misiones (PUCE) sobre la Zona de Desarrollo Próximo, andamiaje y mentoría socrática.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
